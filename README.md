@@ -2,8 +2,7 @@
 
 Nhom so: ......  Lop: ..........
 
-| # | Ho ten | MSSV |
-|---|TRAN MINH NHO|77482403195|
+|TRAN MINH NHO|77482403195|
 | 1 | | |
 | 2 | | |
 | 3 | | |
